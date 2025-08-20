@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fafafa;
+  --primary-500: #131315;
+
+  --reverse: #fafafa;
+  --purple: #c0c3fd;
+
+  font-family: var(--font-open-sans), sans-serif;
+
+  --gradient: linear-gradient(135deg, var(--reverse), var(--reverse));
+}
+
+
+
+:root.dark {
+  --background: #131315;
+  --primary-500: #fafafa;
+
+  --reverse: #131315;
+  --purple: #918cff;
+
+  --gradient: linear-gradient(135deg, var(--primary-500), var(--primary-500));
+
+}
+
+@theme {
+  --color-primary: var(--primary-500);
+  --color-reverse: var(--reverse);
+  --color-text: #fafafa;
+  --color-purple: var(--purple);
+}
+
+/* #about {
+  background: var(--gradient-light);
+} */
+
+.container {
+  padding-inline: 20px;
+}
+
+body {
+  overflow-x: hidden;
+  background: var(--background);
+  font-family: var(--font-open-sans), sans-serif;
+  transition: background-color 0.5s ease, color 0.5s ease !important;
+}
+
+.menu {
+  width: 90%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 40;
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(100%);
+  transition: transform 0.5s ease, opacity 0.5s ease, visibility 0s 0.5s;
+}
+
+.menuOpen {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+  transition: transform 0.5s ease, opacity 0.5s ease, visibility 0s;
+}
+
+.menuClosed {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(100%);
+  transition: transform 0.5s ease, opacity 0.5s ease, visibility 0s 0.5s;
+}
+
+.animate:hover .animate-arrow path {
+  animation: animate-arrow 0.4s cubic-bezier(0.68, -0.6, 0.32, 1.6);
+}
+
+@keyframes animate-arrow {
+  0% {
+    transform: translateY(0);
+  }
+
+  25% {
+    transform: translateY(20px);
+  }
+
+  50% {
+    transform: translateX(-30px);
+  }
+
+  55% {
+    transform: translateY(-20px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.bg-light {
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cg fill='%230c1c25' fill-opacity='.04' fill-rule='evenodd'%3E%3Cpath d='M96 95h4v1h-4v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4zm-1 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-9-10h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm9-10v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-9-10h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm9-10v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-9-10h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm9-10v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-10 0v-9h-9v9zm-9-10h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9zm10 0h9v-9h-9z' opacity='.5'/%3E%3Cpath d='M6 5V0H5v5H0v1h5v94h1V6h94V5z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes rotate {
+  to {
+    --angle: 360deg;
+  }
+}

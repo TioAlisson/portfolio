@@ -1,0 +1,49 @@
+{
+  "Nav": {
+    "home": "Inicio",
+    "works": "Trabalhos",
+    "skills": "Habilidades",
+    "about": "Sobre"
+  },
+  "Education": {
+    "title": "Educação",
+    "introParagraph": "Sempre fui apaixonado por tecnologia, e entre 2022 e 2024 cursei Técnico em Informática no CEDUP Renato Ramos da Silva, onde tive meu primeiro contato prático com desenvolvimento de software. Em 2025, iniciei a graduação em Sistemas de Informação na Uniplac para aprofundar meus conhecimentos. Fora da sala de aula, me mantenho em constante aprendizado, acompanhando conteúdos online sobre programação e boas práticas de desenvolvimento.",
+    "timelineTitle": "Linha do tempo",
+    "additionalInterestsLabel": "Interesses adicionais:",
+    "interests": "Consumo regularmente conteúdos no YouTube, com foco em tecnologias e tendências de desenvolvimento",
+    "timeline": [
+      {
+        "institution": "Uniplac",
+        "course": "Sistema de Informação – (2º Semestre)",
+        "period": "2025 - 2028",
+        "description": "Iniciei com desenvolvimento Web, lógica em C++ e arquitetura de computadores, agora aprofundando conhecimentos em programação prática e banco de dados."
+      },
+      {
+        "institution": "CEDUP Renato Ramos da Silva",
+        "course": "Técnico em Informática",
+        "period": "2022 - 2024",
+        "description": "Formação técnica voltada para o desenvolvimento de sistemas, manutenção de computadores, redes e lógica de programação. Desenvolvi habilidades em linguagens de programação, modelagem de sistemas, programação para web, banco de dados e no desenvolvimento de um ",
+        "project": {
+          "text": "projeto final (TCC)",
+          "url": "https://cedup-next.vercel.app/"
+        }
+      }
+    ]
+  },
+  "Contact": {
+    "title": "Contato",
+    "introParagraph": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto cum, ut fugiat laboriosam quia voluptatum praesentium accusantium beatae aliquid, quis eius architecto. Quas officia maiores quae inventore itaque reprehenderit temporibus.",
+    "ContactText": [
+      { "label": "Address", "value": "Lages, SC" },
+      { "label": "Phone", "value": "(49) 9 9961-6212" },
+      { "label": "E-mail", "value": "alisson.contact.dev@gmail.com" }
+    ],
+    "titleForm": "Contact Form",
+    "ContactForm": [
+      { "placeholder": "Nome completo", "type": "text" },
+      { "placeholder": "Endereço de e-mail", "type": "email" },
+      { "placeholder": "Telefone", "type": "tel" },
+      { "placeholder": "Sua mensagem aqui", "type": "textarea" }
+    ]
+  }
+}

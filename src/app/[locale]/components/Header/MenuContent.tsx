@@ -1,0 +1,31 @@
+'use client';
+
+import { useMenu } from '@/contexts/MenuContext';
+import { useTranslations } from 'next-intl';
+import Nav from "./NavLink";
+import { navItems } from '../../../../../data/navItems';
+
+export default function MenuContent() {
+  const { isOpen, toggleMenu } = useMenu();
+  const t = useTranslations();
+
+  return (
+    <div 
+      className={`absolute top-0 right-0 ${isOpen ? 'bg-zinc-600/80 w-full h-dvh' : ''}`}
+      onClick={() => toggleMenu()}
+    >
+      <div 
+        className={`absolute top-0 right-0 !bg-[#171616]/95 p-6 shadow-lg rounded-md z-40 h-dvh transition-all duration-500 ${isOpen ? 'menu menuOpen' : 'menu menuClosed'}`}
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div>
+          <div className="flex flex-col gap-4 mt-10 pb-12">
+            {navItems.map((item, index) => (
+              <Nav key={index} href={item.href} label={t(item.labelKey)} />
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
