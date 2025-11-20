@@ -1,10 +1,12 @@
 'use client'
 
+import { useTranslations } from "next-intl";
 import GithubSolid from "../icons/GithubSolid";
 import ItemSkill from "./ItemSkill";
 
 export default function SkillSet() {
 
+    const t = useTranslations('MySkills');
     const skills = [
         { name: 'Figma', icon: '/figma.svg' },
         { name: 'HTML', icon: '/html.svg' },
@@ -20,10 +22,10 @@ export default function SkillSet() {
     ];
 
     return (
-        <div className="container mx-auto pb-20 lg:pb-32">
+        <div className="container mx-auto pb-20 lg:pb-32" id="tools">
             <div className="text-center text-primary max-w-[720px] mx-auto">
-                <h1 className="text-5xl font-semibold">My Skills</h1>
-                <p className="mt-5 mb-8">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Id corporis non aliquid similique natus earum tempora minus consequatur eligendi.</p>
+                <h1 className="text-5xl font-semibold">{t('title')}</h1>
+                <p className="mt-5 mb-8">{t('subtitle')}</p>
             </div>
             <div className="max-w-[720px] mx-auto flex flex-wrap justify-center gap-6">
                 {skills.map((skill, index) => (

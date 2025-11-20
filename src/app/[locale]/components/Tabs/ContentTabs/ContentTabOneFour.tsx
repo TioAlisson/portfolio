@@ -1,12 +1,16 @@
+import { useTranslations } from "next-intl";
+import Timeline from "../About/Timeline";
+
 export default function ContentTabFour() {
+
+  const t = useTranslations('About.Experience');
+
   return (
     <div>
+      <h1 className="text-4xl uppercase font-bold">{t('title')}</h1>
+      <p className="mt-5 mb-6 line-clamp-6"><span className="font-bold text-purple">{t('subtitleColor')}</span>{t('subtitle')}</p>
       <div>
-        <h1 className="text-4xl uppercase font-bold">Experiência</h1>
-        <p className="mt-5 mb-6 line-clamp-6"><span className="font-bold text-purple">Estagiário, Lages - Loop3</span> | Atuei com tecnologias como Next.js, React, Tailwind CSS, TypeScript e MySQL. Usava Git e Azure e metodologia Scrum. Auxiliava no desenvolvimento com base em layouts do Figma. Foi um estágio muito enriquecedor, onde pude aplicar na prática o que vinha estudando.</p>
-        <div>
-         
-        </div>
+        <Timeline />
       </div>
     </div>
   );

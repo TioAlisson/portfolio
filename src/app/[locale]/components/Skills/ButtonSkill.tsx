@@ -19,6 +19,7 @@ export default function ButtonSkill({ activeIndex, setActiveIndex }: ButtonSkill
         <button
           key={index}
           onClick={() => setActiveIndex(index)}
+          aria-label={`Ativar skill ${index}`}
           className={`
               w-10 h-10 rounded-full border-4 z-10 cursor-pointer
               transition-all duration-300 ease-[cubic-bezier(0.4,0,0.2,1)] first:me-20 block

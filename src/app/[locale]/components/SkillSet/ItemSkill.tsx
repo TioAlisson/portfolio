@@ -1,7 +1,6 @@
 'use client'
 
 import Image from "next/image";
-import { useTheme } from "../../hooks/useTheme";
 
 interface ItemSkillProps {
     image: React.ReactNode;
@@ -9,25 +8,17 @@ interface ItemSkillProps {
     name: string;
 }
 
-const themeColors = {
-    light: { bgColor: '#f9fafb', colorStart: '#070707', colorEnd: '#687aff' },
-    dark: { bgColor: '#131219', colorStart: '#d1d5db', colorEnd: '#a5b4fc' }
-};
-
 export default function ItemSkill({ image, alt, name }: ItemSkillProps) {
-    const { theme } = useTheme();
-    const colors = themeColors[theme as keyof typeof themeColors];
+
+    const border = `px-5 py-5 border-4 text-primary text-center rounded-2xl border-transparent cursor-pointer
+    [animation:rotate_2.5s_linear_infinite]
+    [background:linear-gradient(var(--item-bg-color),var(--item-bg-color))_padding-box,linear-gradient(var(--angle),var(--color-start),var(--color-end))_border-box] 
+    group-hover:scale-105`
 
     return (
         <div className="text-center group flex flex-col items-center">
             <div
-                className="px-5 py-5 border-4 text-primary text-center rounded-2xl border-transparent cursor-pointer
-              [animation:rotate_2.5s_linear_infinite]
-              [background:linear-gradient(var(--bg-color),var(--bg-color))_padding-box,linear-gradient(var(--angle),var(--color-start),var(--color-end))_border-box] 
-              group-hover:scale-105"
-                style={{
-                    '--bg-color': colors.bgColor, '--color-start': colors.colorStart, '--color-end': colors.colorEnd
-                } as React.CSSProperties}
+                className={border}
             >
                 <div>
                     {typeof image === 'string' ? (

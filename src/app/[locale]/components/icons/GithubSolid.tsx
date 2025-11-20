@@ -5,7 +5,7 @@ interface GithubSolidProps {
   fillColor?: string
 }
 
-export default function GithubSolid({ className = "", width = 18, height = 18, fillColor = "currentColor" }: GithubSolidProps) {
+export default function GithubSolid({ className = "", width = 24, height = 24, fillColor = "currentColor" }: GithubSolidProps) {
   return (
     <svg
       className={`${className} inline`}

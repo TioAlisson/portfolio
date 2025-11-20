@@ -3,47 +3,248 @@
     "home": "Home",
     "works": "Works",
     "skills": "Skills",
-    "about": "About"
+    "about": "About",
+    "tools": "Technologies",
+    "contact": "Contact"
   },
-  "Education": {
-    "title": "Educação",
-    "introParagraph": "Sempre fui apaixonado por tecnologia, e entre 2022 e 2024 cursei Técnico em Informática no CEDUP Renato Ramos da Silva, onde tive meu primeiro contato prático com desenvolvimento de software. Em 2025, iniciei a graduação em Sistemas de Informação na Uniplac para aprofundar meus conhecimentos. Fora da sala de aula, me mantenho em constante aprendizado, acompanhando conteúdos online sobre programação e boas práticas de desenvolvimento.",
-    "timelineTitle": "Linha do tempo",
-    "additionalInterestsLabel": "Interesses adicionais:",
-    "interests": "Consumo regularmente conteúdos no YouTube, com foco em tecnologias e tendências de desenvolvimento",
-    "timeline": [
+  "Hero": {
+    "title": "Front-End Developer",
+    "btnDownload": "Download CV",
+    "btnWorks": "See My Works",
+    "btnSend": "To Send",
+    "subtitle": "I transform ideas into",
+    "wordsAnimate": [
+      { "phrase": "digital experiences." },
+      { "phrase": "modern web apps." },
+      { "phrase": "intuitive navigations." },
+      { "phrase": "visual experiences." },
+      { "phrase": "design and code." }
+    ],
+    "descriptions": {
+      "cedupNext": "My thesis project in Next.js. A modern, responsive web app with a 100% original design based on the previous project, but expanded with new pages.",
+      "productivity": "A study-focused landing page to practice front-end fundamentals. It was an essential exercise for improving semantic HTML and CSS techniques.",
+      "bgr": "Personal project focused on the front-end to consume a background removal API. The challenge was to create a simple, functional interface for the tool.",
+      "integrativa1": "MVP of an academic project (Integrativa). The focus was to validate an idea through a functional form for data collection.",
+      "untitled": "Site developed as a college activity, focused on studying componentization and advanced styling and UI design techniques.",
+      "enjoy": "Front-end study focused on multi-screen architecture. The project explores an authentication flow (login/register) and navigation with a sidebar.",
+      "cedupBase": "My first complete site, built with HTML, CSS, and Vanilla JS. The project also integrated external libraries like Swiper, AOS, and Bootstrap.",
+      "fps": "First freelance project for selling parts. Practical experience with PHP, focused on database creation and the e-commerce business logic.",
+      "money": "Personal expense tracking web app, developed as a final semester project. The entire focus was directed towards creating a good UX/UI.",
+      "uniplac": "Academic landing page for the web discipline. The project's main challenge was structuring a large volume of information in a clear and accessible way.",
+      "integrativa2": "SyncFlow MVP. Fullstack development (Next.js + Supabase) focused on validating data architecture and process management workflow."
+    }
+  },
+  "Skills": {
+    "title": "Skill-Set",
+    "softTitle": "Soft Skills",
+    "hardTitle": "Hard Skills",
+    "soft": [
       {
-        "institution": "Uniplac",
-        "course": "Sistema de Informação – (2º Semestre)",
-        "period": "2025 - 2028",
-        "description": "Iniciei com desenvolvimento Web, lógica em C++ e arquitetura de computadores, agora aprofundando conhecimentos em programação prática e banco de dados."
+        "icon": "communication",
+        "title": "Communication",
+        "description": "I prioritize keeping the team aligned, offering help, and asking for it when I need to."
       },
       {
-        "institution": "CEDUP Renato Ramos da Silva",
-        "course": "Técnico em Informática",
-        "period": "2022 - 2024",
-        "description": "Formação técnica voltada para o desenvolvimento de sistemas, manutenção de computadores, redes e lógica de programação. Desenvolvi habilidades em linguagens de programação, modelagem de sistemas, programação para web, banco de dados e no desenvolvimento de um ",
-        "project": {
-          "text": "projeto final (TCC)",
-          "url": "https://cedup-next.vercel.app/"
-        }
+        "icon": "support",
+        "title": "Teamwork",
+        "description": "I believe that for quality work, it's essential to know when to help or ask for help."
+      },
+      {
+        "icon": "proactivity",
+        "title": "Proactivity",
+        "description": "I constantly seek to learn on my own and apply new knowledge to my work."
+      },
+      {
+        "icon": "resilience",
+        "title": "Resilience",
+        "description": "I am patient and persistent, overcoming challenges and maintaining focus, even under pressure."
+      },
+      {
+        "icon": "autonomy",
+        "title": "Autonomy",
+        "description": "I prefer to solve problems independently but also know when to seek help or collaborate."
+      },
+      {
+        "icon": "discipline",
+        "title": "Discipline",
+        "description": "I follow routines and deadlines with focus, ensuring efficiency in my work and constant learning."
+      }
+    ],
+    "hard": [
+      {
+        "icon": "next",
+        "title": "React & Next.js",
+        "description": "Building applications with React and Next.js, using HTML, CSS, and TS efficiently."
+      },
+      {
+        "icon": "ts",
+        "title": "JavaScript/TypeScript",
+        "description": "Proficiency in these languages for modern frontend development."
+      },
+      {
+        "icon": "tailwind",
+        "title": "Tailwind CSS & CSS",
+        "description": "Creating responsive layouts and developing reusable components."
+      },
+      {
+        "icon": "mysql",
+        "title": "MySQL",
+        "description": "Knowledge of database management and manipulation."
+      },
+      {
+        "icon": "github",
+        "title": "Git (Version Control)",
+        "description": "Experience using Git for code version control."
+      },
+      {
+        "icon": "figma",
+        "title": "Figma",
+        "description": "Experience in interface design and prototyping."
       }
     ]
   },
+  "About": {
+    "tabs": [
+      { "name": "Skills", "icon": "proactivity" },
+      { "name": "Education", "icon": "education" },
+      { "name": "Projects", "icon": "project" },
+      { "name": "Experience", "icon": "experience" }
+    ],
+    "AboutMe": {
+      "title": "Skills",
+      "subtitle": "With hands-on experience in web development and interface design, I use technologies like Next.js, React, and Tailwind CSS to create modern, high-performance solutions. I believe that user experience is fundamental, which is why I always aim to deliver intuitive and responsive interfaces. I am constantly seeking continuous improvement, learning, and applying new technologies.",
+      "ido": "What I know!",
+      "card": [
+        {
+          "icon": "development",
+          "title": "Web Development",
+          "description": "Creating modern and responsive interfaces using Next.js, React, and Tailwind CSS, always focusing on performance and user experience."
+        },
+        {
+          "icon": "design",
+          "title": "Design & UX/UI",
+          "description": "I have experience in interface design, using Figma to create intuitive solutions that prioritize the user experience."
+        },
+        {
+          "icon": "mentality",
+          "title": "Growth Mindset",
+          "description": "I always face challenges as learning opportunities. I seek to grow professionally and personally, constantly absorbing knowledge."
+        },
+        {
+          "icon": "quality",
+          "title": "Personal Qualities",
+          "description": "I am proactive in problem-solving and value clear communication, ensuring effective collaboration with the team and clients."
+        }
+      ]
+    },
+    "Education": {
+      "title": "Education",
+      "introParagraph": "Since high school, I have always been interested in technology. After graduating, I truly decided to delve deeper into the field by taking a technical course in Informatics at CEDUP. During the course, I had my first practical contact with software development, which made me certain that this was the right area for me. In 2025, I began my bachelor's degree in Information Systems at Uniplac, seeking to further enhance my knowledge in technology.",
+      "timelineTitle": "Timeline",
+      "additionalInterestsLabel": "Additional Interests: ",
+      "interests": "I regularly consume content on YouTube, focusing on technologies and development trends.",
+      "timeline": [
+        {
+          "course": "Information Systems – (2nd Semester) - Uniplac",
+          "description": "Started my undergraduate degree with a focus on Web development, C++ logic, and computer architecture, now deepening my knowledge in practical programming and databases.",
+          "period": "2025 - 2028"
+        },
+        {
+          "course": "Technician in Informatic - CEDUP Renato Ramos da Silva",
+          "description": "Technical training focused on systems development, computer maintenance, networks, and programming logic. I developed skills in programming languages, systems modeling, web programming, databases, and in the development of a ",
+          "period": "2022 - 2024",
+          "project": "final project (TCC)."
+        }
+      ]
+    },
+    "Project": {
+      "title": "Projects",
+      "subtitle": "During my internship at Loop3, I was involved in the development of several projects using modern technologies such as Next.js, React, Tailwind CSS, and TypeScript. I have also independently undertaken some personal projects to deepen my knowledge and test new functionalities, always seeking to improve my techniques and development practices.",
+      "myProject": "My Projects",
+      "viewProject": "View All Projects",
+      "nameRepository": "Repository",
+      "nameDemo": "Demo"
+    },
+    "Experience": {
+      "title": "Experience",
+      "subtitleColor": "Intern, Lages - Loop3 ",
+      "subtitle": "I worked with technologies such as Next.js, React, Tailwind CSS, TypeScript, and MySQL. I used Git, Azure, and the Scrum methodology. I assisted in development based on Figma layouts. It was a very enriching internship where I could apply what I had been studying in practice.",
+      "myHistory": "My Story",
+      "lineTemp": "TIMELINE",
+      "timeline": [
+        {
+          "icon": "loading",
+          "year": "2022",
+          "paragraph": "Chapter 1 - The Beginning: First real contact with programming during the technical course in Informatics at CEDUP Renato Ramos da Silva, focusing on databases and web development. This sparked an interest in merging design + code to create modern interfaces."
+        },
+        {
+          "icon": "autonomy",
+          "year": "2023",
+          "paragraph": "Chapter 2 - First Projects: Development of small, practical projects during the technical course. Studied technologies like HTML, CSS, and JavaScript. Participated in team projects, which helped develop communication and organization skills."
+        },
+        {
+          "icon": "rocket",
+          "year": "2023-2024",
+          "paragraph": "Chapter 3 - Career Start: Internship at Loop3 as a Frontend Developer (remote). Key technologies: Next.js, React, Tailwind CSS, TypeScript, MySQL, and Figma. Gained experience with Scrum and Git for version control and teamwork."
+        },
+        {
+          "icon": "globeWeb",
+          "year": "2024-2025",
+          "paragraph": "Chapter 4 - Featured Projects: Loop3 Site → Developed a responsive platform for digital certificates. Cedup Site (TCC) → Redesigned the school's website, focusing on usability and clear navigation. Utilized modern technologies and visual tools."
+        },
+        {
+          "icon": "education",
+          "year": "2025",
+          "paragraph": "Chapter 5 - Academic Education: Completed the technical course in Informatics. Enrolled in Information Systems at Uniplac (starting 2nd semester 2025). Expanding knowledge beyond the frontend, with an interest in backend and databases."
+        },
+        {
+          "icon": "calendar",
+          "year": "Future",
+          "paragraph": "Chapter 6 - The Future: Goal of becoming a complete fullstack developer. Continuing to create interfaces while also mastering backend integrations. Interested in new technologies and development trends."
+        }
+      ]
+    }
+  },
+  "MySkills": {
+    "title": "Technologies I've Used",
+    "subtitle": "Tools and languages used in the development of interfaces and web applications, with a focus on performance, usability, and best practices."
+  },
   "Contact": {
     "title": "Contact",
-    "introParagraph": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto cum, ut fugiat laboriosam quia voluptatum praesentium accusantium beatae aliquid, quis eius architecto. Quas officia maiores quae inventore itaque reprehenderit temporibus.",
+    "introParagraph": "If you want to get in touch, feel free to use the form or connect through my social networks. You can also send me an <emailLink>email</emailLink> or call me on <whatsappLink>WhatsApp</whatsappLink>. I am always open to new opportunities and collaborations.",
+    "titleForm": "Contact Form",
     "ContactText": [
       { "label": "Address", "value": "Lages, SC" },
-      { "label": "Phone", "value": "(49) 9 9961-6212" },
-      { "label": "E-mail", "value": "alisson.contact.dev@gmail.com" }
+      {
+        "label": "Phone",
+        "value": "(49) 9 9961-6212",
+        "href": "https://wa.me/5549999616212"
+      },
+      {
+        "label": "Email",
+        "value": "alisson.contact.dev@gmail.com",
+        "href": "mailto:alisson.contact.dev@gmail.com"
+      }
     ],
-    "titleForm": "Contact Form",
     "ContactForm": [
-      { "placeholder": "Nome completo", "type": "text" },
-      { "placeholder": "Endereço de e-mail", "type": "email" },
-      { "placeholder": "Telefone", "type": "tel" },
-      { "placeholder": "Sua mensagem aqui", "type": "textarea" }
+      { "placeholder": "Full Name", "type": "text", "name": "nome" },
+      { "placeholder": "Email Address", "type": "email", "name": "email" },
+      { "placeholder": "Phone Number", "type": "tel", "name": "telefone" },
+      {
+        "placeholder": "Your message here",
+        "type": "textarea",
+        "name": "mensagem"
+      }
     ]
+  },
+  "Footer": {
+    "phrase": "Believe in the power of persistence. Even when the path seems impossible, every effort counts. The best is yet to come!",
+    "experience": "2 years experience",
+    "experienceColor": "my work",
+    "rights": "Developed by Alisson | All rights reserved."
+  },
+  "PageProject": {
+    "returnHome": "Return Home",
+    "returnHomeM": "Return"
   }
 }

@@ -1,15 +1,16 @@
 "use client";
 
-import Image from "next/image";
 import { useTheme } from "../../../hooks/useTheme";
-import Teste from "../../../../../../public/Teste.jpg";
+import ListIcons from "../../Skills/ListIcons";
 
 interface NavLinkAboutProps {
+    name: string
     isActive: boolean;
+    icon: string;
     onClick: () => void;
 }
 
-export default function NavLinkAbout({ isActive, onClick }: NavLinkAboutProps) {
+export default function NavLinkAbout({ name, isActive, icon, onClick }: NavLinkAboutProps) {
     const { theme } = useTheme();
 
     const activeClasses = "transition-colors ease-in-out bg-purple";
@@ -18,12 +19,17 @@ export default function NavLinkAbout({ isActive, onClick }: NavLinkAboutProps) {
 
     return (
         <div
-            className={`text-reverse w-full rounded-xl flex flex-col p-2 px-4 items-center justify-center cursor-pointer
+            className={`text-reverse w-full rounded-xl flex flex-col p-2 items-center justify-center cursor-pointer transition-colors ease-in-out
                 ${themeClasses} ${isActive ? activeClasses : inactiveClasses}`}
             onClick={onClick}
         >
-            <Image src={Teste} alt="Icon" width={40} />
-            <p>Name</p>
+           <div className={`${isActive ? "text-primary" : ""}`}>
+                <ListIcons
+                    icon={icon}
+                    className="w-[28px] h-[28px] mx-auto my-1"
+                />
+                <p className="text-xs md:text-base mt-1">{name}</p>
+            </div>
         </div>
     );
 }

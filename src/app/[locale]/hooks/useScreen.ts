@@ -1,7 +1,12 @@
+'use client'
+
 import { useEffect, useState } from 'react';
 
-export default function useBreakpointMatch(breakpoint: number, operator: 'min' | 'max' = 'max'): boolean {
-  const [matches, setMatches] = useState(false);
+export default function useBreakpointMatch(
+  breakpoint: number,
+  operator: 'min' | 'max' = 'max'
+): boolean | undefined {
+  const [matches, setMatches] = useState<boolean | undefined>(undefined);
 
   useEffect(() => {
     const checkScreen = () => {

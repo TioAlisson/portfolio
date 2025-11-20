@@ -3,7 +3,7 @@ import { useTranslations } from 'next-intl';
 
 export default function ContentTabTwo() {
 
-  const t = useTranslations('Education');
+  const t = useTranslations('About.Education');
   const educationData = t.raw('timeline'); 
 
   return (

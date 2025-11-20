@@ -5,7 +5,7 @@ interface WhatsappProps {
     fillColor?: string
 }
 
-export default function Whatsapp({ width = 32, height = 32, className = '', fillColor = "currentColor" }: WhatsappProps) {
+export default function Whatsapp({ width = 24, height = 24, className, fillColor = "currentColor" }: WhatsappProps) {
     return (
         <svg
             width={width}

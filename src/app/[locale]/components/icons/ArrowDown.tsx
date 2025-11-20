@@ -5,7 +5,7 @@ interface ArrowDownProps {
     fillColor?: string
 }
 
-export default function ArrowDown({ className, width = 28, height = 28, fillColor = "currentColor" }: ArrowDownProps) {
+export default function ArrowDown({ className, width = 24, height = 24, fillColor = "currentColor" }: ArrowDownProps) {
     return (
         <svg
             className={`${className} bg-primary rounded-full animate-arrow`}

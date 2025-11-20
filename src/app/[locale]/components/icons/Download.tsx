@@ -5,7 +5,7 @@ interface DownloadProps {
     fillColor?: string
 }
 
-export default function Download({ className = "", width = 32, height = 32, fillColor = "currentColor" }: DownloadProps) {
+export default function Download({ className = "", width = 24, height = 24, fillColor = "currentColor" }: DownloadProps) {
     return (
         <svg
             className={`${className} w-full`}

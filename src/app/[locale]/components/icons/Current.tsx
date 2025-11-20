@@ -5,7 +5,7 @@ interface CurrentProps {
     fillColor?: string
 }
 
-export default function Current({ className = "", width = 18, height = 18, fillColor = "currentColor" }: CurrentProps) {
+export default function Current({ className = "", width = 24, height = 24, fillColor = "currentColor" }: CurrentProps) {
     return (
         <svg
             className={`${className} cursor-pointer`}

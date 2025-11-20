@@ -5,7 +5,7 @@ interface LinkedinProps {
     fillColor?: string
 }
 
-export default function Linkedin({ width = 32, height = 32, className = '', fillColor = "currentColor" }: LinkedinProps) {
+export default function Linkedin({ width = 24, height = 24, className = '', fillColor = "currentColor" }: LinkedinProps) {
     return (
         <svg
             width={width}

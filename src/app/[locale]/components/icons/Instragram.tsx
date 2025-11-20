@@ -5,7 +5,7 @@ interface InstagramProps {
     fillColor?: string
 }
 
-export default function Instagram({ width = 32, height = 32, className = '', fillColor = "currentColor" }: InstagramProps) {
+export default function Instagram({ width = 24, height = 24, className = '', fillColor = "currentColor" }: InstagramProps) {
     return (
         <svg
             width={width}

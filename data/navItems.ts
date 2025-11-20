@@ -1,6 +1,8 @@
 export const navItems = [
-  { href: '/', labelKey: 'Nav.home' },
-  { href: '#works', labelKey: 'Nav.works' },
-  { href: '#skills', labelKey: 'Nav.skills' },
+  { href: '#home', labelKey: 'Nav.home' },
+  { href: '#projects', labelKey: 'Nav.works' },
+  { href: '#skillSH', labelKey: 'Nav.skills' },
   { href: '#about', labelKey: 'Nav.about' },
+  { href: '#tools', labelKey: 'Nav.tools' },
+  { href: '#contact', labelKey: 'Nav.contact' }
 ];

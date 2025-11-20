@@ -5,7 +5,7 @@ interface GitHubProps {
     fillColor?: string
 }
 
-export default function Github({ width = 32, height = 32, className = '', fillColor = "currentColor" }: GitHubProps) {
+export default function Github({ width = 24, height = 24, className = '', fillColor = "currentColor" }: GitHubProps) {
     return (
         <svg
             width={width}

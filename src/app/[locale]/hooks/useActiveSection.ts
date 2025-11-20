@@ -1,31 +1,34 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from 'react';
 
-const useActiveSection = (sectionIds: string[]) => {
-  const [activeSection, setActiveSection] = useState<string>("home");
+export default function useActiveSection(
+  sectionIds: string[],
+  isClickScrolling = false
+): string {
+  const [activeSection, setActiveSection] = useState('home');
+  const observer = useRef<IntersectionObserver | null>(null);
 
   useEffect(() => {
-    const handleScroll = () => {
-      if (window.scrollY < 50) {
-        setActiveSection("home");
-        return;
-      }
+    if (isClickScrolling) return;
 
-      const currentSection = sectionIds.find((id) => {
-        const element = document.getElementById(id);
-        if (!element) return false;
-
-        const rect = element.getBoundingClientRect();
-        return rect.top <= 100 && rect.bottom >= 100;
-      });
-
-      if (currentSection) setActiveSection(currentSection);
+    const handleIntersect = (entries: IntersectionObserverEntry[]) => {
+      const entry = entries.find(e => e.isIntersecting);
+      setActiveSection(entry?.target.id || 'home');
     };
 
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [sectionIds]);
+    observer.current?.disconnect();
+    observer.current = new IntersectionObserver(handleIntersect, {
+      rootMargin: '-30% 0px -30% 0px',
+    });
+
+    sectionIds.forEach(id => {
+      const element = document.getElementById(id);
+      if (element) {
+        observer.current?.observe(element);
+      }
+    });
+
+    return () => observer.current?.disconnect();
+  }, [sectionIds, isClickScrolling]);
 
   return activeSection;
-};
-
-export default useActiveSection;
+}

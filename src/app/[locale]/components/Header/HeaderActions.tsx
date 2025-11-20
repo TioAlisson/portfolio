@@ -1,10 +1,21 @@
-
 import ThemeToggle from "../ThemeToggle";
 import LanguageSelector from "../ButtonLanguage";
+import useBreakpointMatch from "../../hooks/useScreen";
 
-export default function HeaderActions() {
+interface HeaderActionsProps {
+    className?: string;
+    breakpoint?: number;
+    operator?: 'min' | 'max';
+}
+
+export default function HeaderActions({ className, breakpoint, operator = 'max' }: HeaderActionsProps) {
+    const matches = useBreakpointMatch(breakpoint ?? 0, operator);
+    const shouldShow = breakpoint ? matches : true;
+
+    if (!shouldShow) return null;
+
     return (
-        <div className="absolute right-4 top-4 flex gap-4">
+        <div className={`${className} z-50 flex items-center`}>
             <ThemeToggle />
             <LanguageSelector />
         </div>
